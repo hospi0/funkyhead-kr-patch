@@ -4,7 +4,7 @@
 
 - 적용 대상: Funky Head Boxers Plus (Japan) 의 트랙 1 (트랙 2·cue 는 원본 그대로)
 - 원본 md5: `145D00D02F7CF87EF1076C07C0946935`
-- 패치 적용 결과 md5: `30036DB242E52DF6B3B28BAE1AF87801`
+- 패치 적용 결과 md5: `FDD87A69D33B771BBA5A26933EF19818`
 
 ## 폴더
 
